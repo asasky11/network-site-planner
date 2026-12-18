@@ -1,0 +1,2648 @@
+[
+  {
+    "id": "prt-hp-lj-4m",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet 4M (JetDirect Network)",
+    "partNumber": "C2021A",
+    "specsSummary": "طابعة ليزر أحادية شبكية كلاسيكية (1993) بسرعة 8 صفحة/د بدقة 600dpi مع بطاقة HP JetDirect Ethernet",
+    "warrantyYears": 1,
+    "printerSpecs": {
+      "releaseYear": 1993,
+      "printTech": "ليزر أحادي كلاسيكي (Mono Laser)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, LPD 515, SNMP, PostScript",
+      "nicSpeed": "10Mbps Ethernet (JetDirect)"
+    }
+  },
+  {
+    "id": "prt-hp-lj-4m-plus",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet 4M Plus Network",
+    "partNumber": "C2039A",
+    "specsSummary": "طابعة ليزر أحادية شبكية مكتبية (1994) بسرعة 12 صفحة/د مع منفذ JetDirect 10BASE-T ودعم PostScript",
+    "warrantyYears": 1,
+    "printerSpecs": {
+      "releaseYear": 1994,
+      "printTech": "ليزر أحادي كلاسيكي (Mono Laser)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, LPD 515, SNMP, PostScript",
+      "nicSpeed": "10Mbps Ethernet (JetDirect)"
+    }
+  },
+  {
+    "id": "prt-hp-lj-5n",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet 5N Network",
+    "partNumber": "C3952A",
+    "specsSummary": "طابعة ليزر أحادية شبكية لمجموعات العمل (1996) بسرعة 12 صفحة/د، منفذ JetDirect 10BASE-T مدمج",
+    "warrantyYears": 1,
+    "printerSpecs": {
+      "releaseYear": 1996,
+      "printTech": "ليزر أحادي لمجموعات العمل (Mono Laser)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, LPD 515, SNMP, PCL 6",
+      "nicSpeed": "10Mbps Ethernet (JetDirect)"
+    }
+  },
+  {
+    "id": "prt-hp-lj-4000n",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet 4000N Workgroup Network",
+    "partNumber": "C4120A",
+    "specsSummary": "طابعة ليزر أحادية شبكية مكتبية (1997) بسرعة 17 صفحة/د بدقة 1200dpi مع بطاقة JetDirect 600N",
+    "warrantyYears": 1,
+    "printerSpecs": {
+      "releaseYear": 1997,
+      "printTech": "ليزر أحادي (Monochrome Laser)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, LPD 515, SNMP, PCL 6",
+      "nicSpeed": "10/100Mbps Ethernet (JetDirect)"
+    }
+  },
+  {
+    "id": "prt-hp-lj-5000n",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet 5000N A3 Wide-Format Network",
+    "partNumber": "C4111A",
+    "specsSummary": "طابعة ليزر أحادية شبكية مقاس A3 للمخططات والمكاتب (1998) بسرعة 16 صفحة/د، JetDirect 10/100",
+    "warrantyYears": 1,
+    "printerSpecs": {
+      "releaseYear": 1998,
+      "printTech": "ليزر أحادي A3 (Wide-Format Mono)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, LPD 515, SNMP, PostScript",
+      "nicSpeed": "10/100Mbps Ethernet (JetDirect)"
+    }
+  },
+  {
+    "id": "prt-hp-clj-4500n",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "Color LaserJet 4500N Network",
+    "partNumber": "C4086A",
+    "specsSummary": "أولى طابعات الليزر الملونة الشبكية لمجموعات العمل (1998) بسرعة 4 ملون / 16 أحادي، JetDirect",
+    "warrantyYears": 1,
+    "printerSpecs": {
+      "releaseYear": 1998,
+      "printTech": "ليزر ملون (Color Laser)",
+      "isColor": true,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, LPD 515, SNMP, PostScript",
+      "nicSpeed": "10/100Mbps Ethernet (JetDirect)"
+    }
+  },
+  {
+    "id": "prt-hp-lj-4050n",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet 4050N Network",
+    "partNumber": "C4253A",
+    "specsSummary": "طابعة ليزر أحادية شبكية للإدارات (1999) بسرعة 17 صفحة/د، إدارة Web Jetadmin، منفذ JetDirect 10/100",
+    "warrantyYears": 1,
+    "printerSpecs": {
+      "releaseYear": 1999,
+      "printTech": "ليزر أحادي (Monochrome Laser)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, LPD 515, IPP, SNMP",
+      "nicSpeed": "10/100Mbps Ethernet (JetDirect)"
+    }
+  },
+  {
+    "id": "prt-hp-lj-8150n",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet 8150N Departmental A3 Network",
+    "partNumber": "C4266A",
+    "specsSummary": "طابعة ليزر أحادية A3 عالية التحمل للأقسام (2000) بسرعة 32 صفحة/د، JetDirect 610N 10/100 Ethernet",
+    "warrantyYears": 1,
+    "printerSpecs": {
+      "releaseYear": 2000,
+      "printTech": "ليزر أحادي A3 للأقسام (Departmental Mono)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, LPD 515, IPP, SNMP",
+      "nicSpeed": "10/100Mbps Ethernet (JetDirect)"
+    }
+  },
+  {
+    "id": "prt-hp-lj-4100n",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet 4100N Workgroup Network",
+    "partNumber": "C8050A",
+    "specsSummary": "طابعة ليزر أحادية شبكية (2001) بسرعة 25 صفحة/د، خادم طباعة مدمج JetDirect 610N 10/100",
+    "warrantyYears": 1,
+    "printerSpecs": {
+      "releaseYear": 2001,
+      "printTech": "ليزر أحادي (Monochrome Laser)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP, LPD 515, SNMP",
+      "nicSpeed": "10/100Mbps Ethernet (JetDirect)"
+    }
+  },
+  {
+    "id": "prt-hp-lj-9000n",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet 9000n High-Volume A3 Network",
+    "partNumber": "C8520A",
+    "specsSummary": "طابعة ليزر أحادية A3 فائقة التحمل للمطابع الإدارية (2001) بسرعة 50 صفحة/د، JetDirect 10/100",
+    "warrantyYears": 1,
+    "printerSpecs": {
+      "releaseYear": 2001,
+      "printTech": "ليزر أحادي A3 عالي التحمل (High-Volume Mono)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP, LPD 515, SNMP",
+      "nicSpeed": "10/100Mbps Ethernet (JetDirect)"
+    }
+  },
+  {
+    "id": "prt-hp-dj-500-net",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "DesignJet 500 42-inch Network Plotter",
+    "partNumber": "C7770B",
+    "specsSummary": "راسمة مخططات هندسية CAD مقاس 42 بوصة (2001) مجهزة ببطاقة HP JetDirect EIO 10/100 Ethernet",
+    "warrantyYears": 1,
+    "printerSpecs": {
+      "releaseYear": 2001,
+      "printTech": "راسمة مخططات هندسية (Wide-Format Plotter)",
+      "isColor": true,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, HP-GL/2, LPD 515, SNMP",
+      "nicSpeed": "10/100Mbps Ethernet (JetDirect EIO)"
+    }
+  },
+  {
+    "id": "prt-hp-lj-4200n",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet 4200n Network",
+    "partNumber": "Q2426A",
+    "specsSummary": "طابعة ليزر أحادية شبكية عالية الاعتمادية (2002) بسرعة 35 صفحة/د، JetDirect 615n 10/100 Ethernet",
+    "warrantyYears": 1,
+    "printerSpecs": {
+      "releaseYear": 2002,
+      "printTech": "ليزر أحادي (Monochrome Laser)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMP",
+      "nicSpeed": "10/100Mbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-lj-5100dtn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet 5100dtn A3 Duplex Network",
+    "partNumber": "Q1862A",
+    "specsSummary": "طابعة ليزر أحادية شبكية A3 مع طباعة مزدوجة (2002) بسرعة 22 صفحة/د، منفذ JetDirect 10/100",
+    "warrantyYears": 1,
+    "printerSpecs": {
+      "releaseYear": 2002,
+      "printTech": "ليزر أحادي A3 (Wide-Format Mono)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMP",
+      "nicSpeed": "10/100Mbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-clj-4600dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "Color LaserJet 4600dn Network",
+    "partNumber": "C9661A",
+    "specsSummary": "طابعة ليزر ملونة شبكية بمسار طباعة واحد (2002) بسرعة 17 صفحة/د، طباعة مزدوجة، JetDirect 10/100",
+    "warrantyYears": 1,
+    "printerSpecs": {
+      "releaseYear": 2002,
+      "printTech": "ليزر ملون (Color Laser)",
+      "isColor": true,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMP",
+      "nicSpeed": "10/100Mbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-lj-1320n",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet 1320n Compact Network",
+    "partNumber": "Q5928A",
+    "specsSummary": "طابعة ليزر أحادية مكتبية مدمجة شبكية (2004) بسرعة 22 صفحة/د مع طباعة مزدوجة، 10/100 Ethernet",
+    "warrantyYears": 1,
+    "printerSpecs": {
+      "releaseYear": 2004,
+      "printTech": "ليزر أحادي مدمج (Compact Mono Laser)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMP",
+      "nicSpeed": "10/100Mbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-lj-2420dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet 2420dn Workgroup Network",
+    "partNumber": "Q5959A",
+    "specsSummary": "طابعة ليزر أحادية لمجموعات العمل الصغيرة (2004) بسرعة 30 صفحة/د، طباعة مزدوجة، 10/100 Ethernet",
+    "warrantyYears": 1,
+    "printerSpecs": {
+      "releaseYear": 2004,
+      "printTech": "ليزر أحادي (Monochrome Laser)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMP",
+      "nicSpeed": "10/100Mbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-lj-4250n",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet 4250n Enterprise Network",
+    "partNumber": "Q5401A",
+    "specsSummary": "طابعة ليزر أحادية مؤسسية شهيرة (2004) بسرعة 45 صفحة/د بتقنية Instant-On، JetDirect 620n",
+    "warrantyYears": 1,
+    "printerSpecs": {
+      "releaseYear": 2004,
+      "printTech": "ليزر أحادي مؤسسي (Enterprise Mono)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMPv3",
+      "nicSpeed": "10/100Mbps Ethernet (JetDirect)"
+    }
+  },
+  {
+    "id": "prt-hp-lj-4350n",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet 4350n High-Speed Network",
+    "partNumber": "Q5407A",
+    "specsSummary": "طابعة ليزر أحادية سريعة للأقسام (2004) بسرعة 55 صفحة/د وقدرة شهرية 250 ألف صفحة، JetDirect 620n",
+    "warrantyYears": 1,
+    "printerSpecs": {
+      "releaseYear": 2004,
+      "printTech": "ليزر أحادي فائق السرعة (Enterprise Mono)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMPv3",
+      "nicSpeed": "10/100Mbps Ethernet (JetDirect)"
+    }
+  },
+  {
+    "id": "prt-hp-lj-9050dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet 9050dn High-Volume A3 Network",
+    "partNumber": "Q3723A",
+    "specsSummary": "طابعة ليزر أحادية A3 فائقة التحمل (2004) بسرعة 50 صفحة/د وطباعة مزدوجة، JetDirect 10/100 Ethernet",
+    "warrantyYears": 1,
+    "printerSpecs": {
+      "releaseYear": 2004,
+      "printTech": "ليزر أحادي A3 عالي التحمل (High-Volume Mono)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMPv3",
+      "nicSpeed": "10/100Mbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-clj-4700dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "Color LaserJet 4700dn Enterprise Network",
+    "partNumber": "Q7493A",
+    "specsSummary": "طابعة ليزر ملونة مؤسسية شبكية (2005) بسرعة 31 صفحة/د، طباعة مزدوجة تلقائية، JetDirect 10/100",
+    "warrantyYears": 1,
+    "printerSpecs": {
+      "releaseYear": 2005,
+      "printTech": "ليزر ملون مؤسسي (Enterprise Color)",
+      "isColor": true,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMPv3",
+      "nicSpeed": "10/100Mbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-lj-5200dtn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet 5200dtn A3 Network",
+    "partNumber": "Q7546A",
+    "specsSummary": "طابعة ليزر أحادية A3 شبكية للمكاتب الهندسية والمالية (2006) بسرعة 35 صفحة/د وطباعة مزدوجة",
+    "warrantyYears": 1,
+    "printerSpecs": {
+      "releaseYear": 2006,
+      "printTech": "ليزر أحادي A3 (Wide-Format Mono)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMP",
+      "nicSpeed": "10/100Mbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-lj-p3005dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet P3005dn Workgroup Network",
+    "partNumber": "Q7815A",
+    "specsSummary": "طابعة ليزر أحادية شبكية متوسطة الحجم (2006) بسرعة 35 صفحة/د، طباعة مزدوجة، 10/100 Ethernet",
+    "warrantyYears": 1,
+    "printerSpecs": {
+      "releaseYear": 2006,
+      "printTech": "ليزر أحادي (Monochrome Laser)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMP",
+      "nicSpeed": "10/100Mbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-lj-p2015dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet P2015dn Compact Network",
+    "partNumber": "CB368A",
+    "specsSummary": "طابعة ليزر أحادية مكتبية شبكية مدمجة (2007) بسرعة 27 صفحة/د وطباعة مزدوجة، 10/100 Ethernet",
+    "warrantyYears": 1,
+    "printerSpecs": {
+      "releaseYear": 2007,
+      "printTech": "ليزر أحادي مدمج (Compact Mono Laser)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMP",
+      "nicSpeed": "10/100Mbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-lj-p4014n",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet P4014n Gigabit Network",
+    "partNumber": "CB507A",
+    "specsSummary": "طابعة ليزر أحادية شبكية سريعة (2008) بسرعة 45 صفحة/د مع منفذ جيجابت Ethernet وأمان IPsec",
+    "warrantyYears": 1,
+    "printerSpecs": {
+      "releaseYear": 2008,
+      "printTech": "ليزر أحادي مؤسسي (Enterprise Mono)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMPv3, IPsec",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-lj-p4015dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet P4015dn Enterprise Network",
+    "partNumber": "CB526A",
+    "specsSummary": "طابعة ليزر أحادية مؤسسية عالية التحمل (2008) بسرعة 52 صفحة/د، طباعة مزدوجة، 1Gbps Ethernet + IPsec",
+    "warrantyYears": 1,
+    "printerSpecs": {
+      "releaseYear": 2008,
+      "printTech": "ليزر أحادي مؤسسي (Enterprise Mono)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMPv3, IPsec",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-lj-p4515dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet P4515dn High-Speed Network",
+    "partNumber": "CB516A",
+    "specsSummary": "طابعة ليزر أحادية فائقة السرعة للأقسام الكبيرة (2008) بسرعة 62 صفحة/د، طباعة مزدوجة، 1Gbps LAN",
+    "warrantyYears": 1,
+    "printerSpecs": {
+      "releaseYear": 2008,
+      "printTech": "ليزر أحادي فائق السرعة (Enterprise Mono)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMPv3, IPsec",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-lj-p2055dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet P2055dn Office Network",
+    "partNumber": "CE459A",
+    "specsSummary": "طابعة ليزر أحادية مكتبية واسعة الانتشار (2008) بسرعة 35 صفحة/د، طباعة مزدوجة، منفذ 1Gbps Ethernet",
+    "warrantyYears": 1,
+    "printerSpecs": {
+      "releaseYear": 2008,
+      "printTech": "ليزر أحادي (Monochrome Laser)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMP",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-clj-cp2025dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "Color LaserJet CP2025dn Network",
+    "partNumber": "CB495A",
+    "specsSummary": "طابعة ليزر ملونة مكتبية شبكية (2008) بسرعة 21 صفحة/د، طباعة مزدوجة تلقائية، 10/100 Ethernet",
+    "warrantyYears": 1,
+    "printerSpecs": {
+      "releaseYear": 2008,
+      "printTech": "ليزر ملون (Color Laser)",
+      "isColor": true,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMP",
+      "nicSpeed": "10/100Mbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-clj-cp3525dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "Color LaserJet CP3525dn Workgroup",
+    "partNumber": "CC470A",
+    "specsSummary": "طابعة ليزر ملونة لمجموعات العمل (2008) بسرعة 30 صفحة/د، طباعة مزدوجة، منفذ 1Gbps Ethernet",
+    "warrantyYears": 1,
+    "printerSpecs": {
+      "releaseYear": 2008,
+      "printTech": "ليزر ملون لمجموعات العمل (Color Laser)",
+      "isColor": true,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMPv3",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-lj-p3015dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet Enterprise P3015dn",
+    "partNumber": "CE528A",
+    "specsSummary": "طابعة ليزر أحادية مؤسسية فائقة المتانة (2009) بسرعة 42 صفحة/د، لوحة أرقام PIN للطباعة الآمنة، 1GbE",
+    "warrantyYears": 2,
+    "printerSpecs": {
+      "releaseYear": 2009,
+      "printTech": "ليزر أحادي مؤسسي (Enterprise Mono)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMPv3, IPsec",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-clj-cp4525dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "Color LaserJet Enterprise CP4525dn",
+    "partNumber": "CC494A",
+    "specsSummary": "طابعة ليزر ملونة مؤسسية سريعة (2009) بسرعة 42 صفحة/د، طباعة مزدوجة، 1Gbps Ethernet",
+    "warrantyYears": 2,
+    "printerSpecs": {
+      "releaseYear": 2009,
+      "printTech": "ليزر ملون مؤسسي (Enterprise Color)",
+      "isColor": true,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMPv3, IPsec",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-clj-cp5225dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "Color LaserJet Professional CP5225dn A3",
+    "partNumber": "CE712A",
+    "specsSummary": "طابعة ليزر ملونة شبكية مقاس A3 للمخططات والتقارير (2009) بسرعة 20 صفحة/د وطباعة مزدوجة",
+    "warrantyYears": 2,
+    "printerSpecs": {
+      "releaseYear": 2009,
+      "printTech": "ليزر ملون A3 (Wide-Format Color)",
+      "isColor": true,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMP",
+      "nicSpeed": "10/100Mbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-lj-m1536dnf",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet Pro M1536dnf MFP",
+    "partNumber": "CE538A",
+    "specsSummary": "طابعة ليزر أحادية متعددة المهام شبكية مدمجة (2010) بسرعة 26 صفحة/د، طباعة مزدوجة وفاكس، 10/100 LAN",
+    "warrantyYears": 2,
+    "printerSpecs": {
+      "releaseYear": 2010,
+      "printTech": "ليزر أحادي متعددة المهام (Mono MFP)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, AirPrint",
+      "nicSpeed": "10/100Mbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-lj-m601dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet Enterprise 600 M601dn",
+    "partNumber": "CE990A",
+    "specsSummary": "طابعة ليزر أحادية مؤسسية (2011) بسرعة 45 صفحة/د، طباعة مزدوجة، FutureSmart، منفذ 1Gbps Ethernet",
+    "warrantyYears": 2,
+    "printerSpecs": {
+      "releaseYear": 2011,
+      "printTech": "ليزر أحادي مؤسسي (Enterprise Mono)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMPv3",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-lj-m602dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet Enterprise 600 M602dn",
+    "partNumber": "CE992A",
+    "specsSummary": "طابعة ليزر أحادية مؤسسية للأقسام (2011) بسرعة 52 صفحة/د، طباعة مزدوجة، FutureSmart، 1Gbps LAN",
+    "warrantyYears": 2,
+    "printerSpecs": {
+      "releaseYear": 2011,
+      "printTech": "ليزر أحادي مؤسسي (Enterprise Mono)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMPv3",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-lj-m603dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet Enterprise 600 M603dn",
+    "partNumber": "CE995A",
+    "specsSummary": "طابعة ليزر أحادية مؤسسية فائقة السرعة (2011) بسرعة 62 صفحة/د، طباعة مزدوجة، 1Gbps Ethernet",
+    "warrantyYears": 2,
+    "printerSpecs": {
+      "releaseYear": 2011,
+      "printTech": "ليزر أحادي فائق السرعة (Enterprise Mono)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMPv3",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-clj-m551dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet Enterprise 500 Color M551dn",
+    "partNumber": "CF082A",
+    "specsSummary": "طابعة ليزر ملونة مؤسسية (2011) بسرعة 33 صفحة/د، طباعة مزدوجة، FutureSmart، منفذ 1Gbps Ethernet",
+    "warrantyYears": 2,
+    "printerSpecs": {
+      "releaseYear": 2011,
+      "printTech": "ليزر ملون مؤسسي (Enterprise Color)",
+      "isColor": true,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMPv3",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-lj-m401dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet Pro 400 M401dn",
+    "partNumber": "CF278A",
+    "specsSummary": "طابعة ليزر أحادية مكتبية شبكية (2012) بسرعة 35 صفحة/د، طباعة مزدوجة وشاشة لمس، 1Gbps Ethernet",
+    "warrantyYears": 2,
+    "printerSpecs": {
+      "releaseYear": 2012,
+      "printTech": "ليزر أحادي (Monochrome Laser)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, AirPrint",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-lj-m425dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet Pro 400 MFP M425dn",
+    "partNumber": "CF286A",
+    "specsSummary": "طابعة ليزر أحادية متعددة المهام (2012) بسرعة 35 صفحة/د، مسح ضوئي مزدوج وفاكس، 1Gbps Ethernet",
+    "warrantyYears": 2,
+    "printerSpecs": {
+      "releaseYear": 2012,
+      "printTech": "ليزر أحادي متعددة المهام (Mono MFP)",
+      "isColor": false,
+      "hasDuplexScanner": true,
+      "protocols": "RAW 9100, IPP 631, SMB Scan, AirPrint",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-clj-m451dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet Pro 400 Color M451dn",
+    "partNumber": "CE957A",
+    "specsSummary": "طابعة ليزر ملونة مكتبية شبكية (2012) بسرعة 21 صفحة/د، طباعة مزدوجة تلقائية، 10/100 Ethernet",
+    "warrantyYears": 2,
+    "printerSpecs": {
+      "releaseYear": 2012,
+      "printTech": "ليزر ملون (Color Laser)",
+      "isColor": true,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, AirPrint",
+      "nicSpeed": "10/100Mbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-lj-m525dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet Enterprise 500 MFP M525dn",
+    "partNumber": "CF116A",
+    "specsSummary": "طابعة ليزر أحادية متعددة المهام مؤسسية (2012) بسرعة 42 صفحة/د، شاشة لمس 8 بوصة، 1Gbps Ethernet",
+    "warrantyYears": 2,
+    "printerSpecs": {
+      "releaseYear": 2012,
+      "printTech": "ليزر أحادي مؤسسي متعددة المهام (Enterprise MFP)",
+      "isColor": false,
+      "hasDuplexScanner": true,
+      "protocols": "RAW 9100, IPP 631, SMB Scan, SNMPv3",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-ojp-8600",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "OfficeJet Pro 8600 e-All-in-One Network",
+    "partNumber": "CM749A",
+    "specsSummary": "طابعة نافثة للحبر ملونة شبكية للمكاتب (2012) بسرعة 20 صفحة/د، طباعة ومسح مزدوج، Ethernet + Wi-Fi",
+    "warrantyYears": 2,
+    "printerSpecs": {
+      "releaseYear": 2012,
+      "printTech": "حبر أعمال ملون متعددة المهام (OfficeJet MFP)",
+      "isColor": true,
+      "hasDuplexScanner": true,
+      "protocols": "IPP 631, RAW 9100, AirPrint, ePrint",
+      "nicSpeed": "10/100Mbps Ethernet + Wi-Fi"
+    }
+  },
+  {
+    "id": "prt-hp-dj-t520",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "DesignJet T520 36-inch ePrinter Plotter",
+    "partNumber": "CQ893A",
+    "specsSummary": "راسمة مخططات هندسية CAD مقاس 36 بوصة (2012) مع شاشة لمس، 10/100 Ethernet + Wi-Fi",
+    "warrantyYears": 2,
+    "printerSpecs": {
+      "releaseYear": 2012,
+      "printTech": "راسمة مخططات هندسية (Wide-Format Plotter)",
+      "isColor": true,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, HP-GL/2, IPP 631, ePrint",
+      "nicSpeed": "10/100Mbps Ethernet + Wi-Fi"
+    }
+  },
+  {
+    "id": "prt-hp-lj-m712dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet Enterprise 700 M712dn A3",
+    "partNumber": "CF236A",
+    "specsSummary": "طابعة ليزر أحادية A3 مؤسسية (2013) بسرعة 41 صفحة/د، طباعة مزدوجة تلقائية، 1Gbps Ethernet",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2013,
+      "printTech": "ليزر أحادي مؤسسي A3 (Enterprise Mono A3)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMPv3",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-lj-m725dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet Enterprise 700 MFP M725dn A3",
+    "partNumber": "CF066A",
+    "specsSummary": "طابعة وناسخة ليزر أحادية A3 مؤسسية (2013) بسرعة 41 صفحة/د، مسح شبكي مزدوج، 1Gbps Ethernet",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2013,
+      "printTech": "ليزر أحادي A3 متعددة المهام (Enterprise MFP A3)",
+      "isColor": false,
+      "hasDuplexScanner": true,
+      "protocols": "RAW 9100, IPP 631, SMB Scan, SNMPv3",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-lj-m806dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet Enterprise M806dn A3 High-Volume",
+    "partNumber": "CZ244A",
+    "specsSummary": "طابعة ليزر أحادية A3 عالية التحمل للإدارات الكبرى (2013) بسرعة 56 صفحة/د، طباعة مزدوجة، 1Gbps LAN",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2013,
+      "printTech": "ليزر أحادي A3 عالي التحمل (Enterprise Mono A3)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMPv3",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-lj-m830z",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet Enterprise Flow MFP M830z A3",
+    "partNumber": "CF367A",
+    "specsSummary": "آلة تصوير وطباعة ليزر أحادية A3 مؤسسية فائقة الأداء (2013) بسرعة 56 صفحة/د مع لوحة مفاتيح ومسح مزدوج",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2013,
+      "printTech": "ليزر أحادي A3 مؤسسي (Flow MFP A3)",
+      "isColor": false,
+      "hasDuplexScanner": true,
+      "protocols": "RAW 9100, IPP 631, SMB Scan, SNMPv3",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-clj-m750dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "Color LaserJet Enterprise M750dn A3",
+    "partNumber": "D3L09A",
+    "specsSummary": "طابعة ليزر ملونة A3 مؤسسية (2013) بسرعة 30 صفحة/د، طباعة مزدوجة، 1Gbps Ethernet",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2013,
+      "printTech": "ليزر ملون مؤسسي A3 (Enterprise Color A3)",
+      "isColor": true,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMPv3",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-clj-m775dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet Enterprise 700 Color MFP M775dn A3",
+    "partNumber": "CC522A",
+    "specsSummary": "آلة تصوير وطباعة ليزر ملونة A3 مؤسسية (2013) بسرعة 30 صفحة/د، مسح ضوئي مزدوج، 1Gbps Ethernet",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2013,
+      "printTech": "ليزر ملون A3 متعددة المهام (Enterprise Color MFP A3)",
+      "isColor": true,
+      "hasDuplexScanner": true,
+      "protocols": "RAW 9100, IPP 631, SMB Scan, SNMPv3",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-clj-m855dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "Color LaserJet Enterprise M855dn A3",
+    "partNumber": "A2W77A",
+    "specsSummary": "طابعة ليزر ملونة A3 عالية السرعة للمؤسسات (2013) بسرعة 46 صفحة/د، طباعة مزدوجة، 1Gbps LAN",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2013,
+      "printTech": "ليزر ملون A3 فائق التحمل (Enterprise Color A3)",
+      "isColor": true,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMPv3",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-clj-m880z",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "Color LaserJet Enterprise Flow MFP M880z A3",
+    "partNumber": "A2W75A",
+    "specsSummary": "آلة تصوير وطباعة ليزر ملونة A3 رائدة للأقسام الكبرى (2013) بسرعة 46 صفحة/د مع وحدة تدبيس ومسح فائق",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2013,
+      "printTech": "ليزر ملون A3 مؤسسي (Flow Color MFP A3)",
+      "isColor": true,
+      "hasDuplexScanner": true,
+      "protocols": "RAW 9100, IPP 631, SMB Scan, SNMPv3",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-lj-m630dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet Enterprise MFP M630dn",
+    "partNumber": "B3G84A",
+    "specsSummary": "طابعة ليزر أحادية متعددة المهام فائقة السرعة A4 (2014) بسرعة 60 صفحة/د ومسح مزدوج، 1Gbps Ethernet",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2014,
+      "printTech": "ليزر أحادي مؤسسي متعددة المهام (Enterprise MFP)",
+      "isColor": false,
+      "hasDuplexScanner": true,
+      "protocols": "RAW 9100, IPP 631, SMB Scan, SNMPv3",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-clj-m651dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "Color LaserJet Enterprise M651dn",
+    "partNumber": "CZ256A",
+    "specsSummary": "طابعة ليزر ملونة مؤسسية سريعة (2014) بسرعة 45 صفحة/د، طباعة مزدوجة تلقائية، 1Gbps Ethernet",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2014,
+      "printTech": "ليزر ملون مؤسسي (Enterprise Color)",
+      "isColor": true,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMPv3",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-clj-m680dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "Color LaserJet Enterprise MFP M680dn",
+    "partNumber": "CZ248A",
+    "specsSummary": "طابعة ليزر ملونة متعددة المهام مؤسسية (2014) بسرعة 45 صفحة/د، مسح مزدوج، 1Gbps Ethernet",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2014,
+      "printTech": "ليزر ملون مؤسسي متعددة المهام (Enterprise Color MFP)",
+      "isColor": true,
+      "hasDuplexScanner": true,
+      "protocols": "RAW 9100, IPP 631, SMB Scan, SNMPv3",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-lj-m402dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet Pro M402dn",
+    "partNumber": "C5F94A",
+    "specsSummary": "طابعة ليزر أحادية شبكية بتقنية JetIntelligence (2015) بسرعة 40 صفحة/د وطباعة مزدوجة، 1Gbps LAN",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2015,
+      "printTech": "ليزر أحادي (Monochrome Laser)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, AirPrint",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-lj-m426fdn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet Pro MFP M426fdn",
+    "partNumber": "F6W14A",
+    "specsSummary": "طابعة ليزر أحادية متعددة المهام (2015) بسرعة 40 صفحة/د، مسح ضوئي ثنائي بمسار واحد، 1Gbps Ethernet",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2015,
+      "printTech": "ليزر أحادي متعددة المهام (Mono MFP)",
+      "isColor": false,
+      "hasDuplexScanner": true,
+      "protocols": "RAW 9100, IPP 631, SMB Scan, AirPrint",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-clj-m452dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "Color LaserJet Pro M452dn",
+    "partNumber": "CF389A",
+    "specsSummary": "طابعة ليزر ملونة شبكية سريعة بتقنية JetIntelligence (2015) بسرعة 28 صفحة/د وطباعة مزدوجة، 1GbE",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2015,
+      "printTech": "ليزر ملون (Color Laser)",
+      "isColor": true,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, AirPrint",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-clj-m477fdn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "Color LaserJet Pro MFP M477fdn",
+    "partNumber": "CF378A",
+    "specsSummary": "طابعة ليزر ملونة متعددة المهام (2015) بسرعة 28 صفحة/د، مسح ثنائي بمسار واحد، 1Gbps Ethernet",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2015,
+      "printTech": "ليزر ملون متعددة المهام (Color MFP)",
+      "isColor": true,
+      "hasDuplexScanner": true,
+      "protocols": "RAW 9100, IPP 631, SMB Scan, AirPrint",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-lj-m506dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet Enterprise M506dn",
+    "partNumber": "F2A69A",
+    "specsSummary": "طابعة ليزر أحادية مؤسسية بتقنية JetIntelligence (2015) بسرعة 45 صفحة/د، HP Sure Start، 1GbE",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2015,
+      "printTech": "ليزر أحادي مؤسسي (Enterprise Mono)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMPv3",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-lj-m527dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet Enterprise MFP M527dn",
+    "partNumber": "F2A76A",
+    "specsSummary": "طابعة ليزر أحادية متعددة المهام مؤسسية (2015) بسرعة 45 صفحة/د، مسح مزدوج وأمان Sure Start، 1GbE",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2015,
+      "printTech": "ليزر أحادي مؤسسي متعددة المهام (Enterprise MFP)",
+      "isColor": false,
+      "hasDuplexScanner": true,
+      "protocols": "RAW 9100, IPP 631, SMB Scan, SNMPv3",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-lj-m605dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet Enterprise M605dn",
+    "partNumber": "E6B70A",
+    "specsSummary": "طابعة ليزر أحادية مؤسسية عالية السرعة (2015) بسرعة 58 صفحة/د، طباعة مزدوجة، 1Gbps Ethernet",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2015,
+      "printTech": "ليزر أحادي فائق السرعة (Enterprise Mono)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMPv3",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-clj-m553dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "Color LaserJet Enterprise M553dn",
+    "partNumber": "B5L25A",
+    "specsSummary": "طابعة ليزر ملونة مؤسسية سريعة (2015) بسرعة 40 صفحة/د بتقنية JetIntelligence، منفذ 1Gbps Ethernet",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2015,
+      "printTech": "ليزر ملون مؤسسي (Enterprise Color)",
+      "isColor": true,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMPv3",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-clj-m577dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "Color LaserJet Enterprise MFP M577dn",
+    "partNumber": "B5L46A",
+    "specsSummary": "طابعة ليزر ملونة متعددة المهام مؤسسية (2015) بسرعة 40 صفحة/د، مسح ضوئي مزدوج، 1Gbps Ethernet",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2015,
+      "printTech": "ليزر ملون مؤسسي متعددة المهام (Enterprise Color MFP)",
+      "isColor": true,
+      "hasDuplexScanner": true,
+      "protocols": "RAW 9100, IPP 631, SMB Scan, SNMPv3",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-dj-t730",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "DesignJet T730 36-inch Network Plotter",
+    "partNumber": "F9A29A",
+    "specsSummary": "راسمة مخططات هندسية CAD مقاس 36 بوصة (2015) عالية المتانة للمكاتب الميدانية، 1GbE + Wi-Fi",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2015,
+      "printTech": "راسمة مخططات هندسية (Wide-Format Plotter)",
+      "isColor": true,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, HP-GL/2, IPP 631, AirPrint",
+      "nicSpeed": "1Gbps Ethernet + Wi-Fi"
+    }
+  },
+  {
+    "id": "prt-hp-dj-t830",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "DesignJet T830 36-inch MFP Plotter",
+    "partNumber": "F9A30A",
+    "specsSummary": "راسمة وماسحة مخططات هندسية 36 بوصة متعددة المهام (2015) للمشاريع الهندسية، 1GbE + Wi-Fi",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2015,
+      "printTech": "راسمة وماسحة هندسية (Wide-Format MFP Plotter)",
+      "isColor": true,
+      "hasDuplexScanner": true,
+      "protocols": "RAW 9100, HP-GL/2, IPP 631, SMB Scan",
+      "nicSpeed": "1Gbps Ethernet + Wi-Fi"
+    }
+  },
+  {
+    "id": "prt-hp-lj-m203dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet Pro M203dn Compact Network",
+    "partNumber": "G3Q46A",
+    "specsSummary": "طابعة ليزر أحادية مكتبية مدمجة شبكية (2016) بسرعة 30 صفحة/د وطباعة مزدوجة، 10/100 Ethernet",
+    "warrantyYears": 2,
+    "printerSpecs": {
+      "releaseYear": 2016,
+      "printTech": "ليزر أحادي مدمج (Compact Mono Laser)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, AirPrint, Mopria",
+      "nicSpeed": "10/100Mbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-lj-m227fdn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet Pro MFP M227fdn",
+    "partNumber": "G3Q79A",
+    "specsSummary": "طابعة ليزر أحادية متعددة المهام مدمجة (2016) بسرعة 30 صفحة/د مع طباعة مزدوجة وفاكس، 10/100 LAN",
+    "warrantyYears": 2,
+    "printerSpecs": {
+      "releaseYear": 2016,
+      "printTech": "ليزر أحادي متعددة المهام (Compact Mono MFP)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, AirPrint, Mopria",
+      "nicSpeed": "10/100Mbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-lj-m501dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet Pro M501dn",
+    "partNumber": "J8H61A",
+    "specsSummary": "طابعة ليزر أحادية سريعة لمجموعات العمل (2016) بسرعة 45 صفحة/د وطباعة مزدوجة، 1Gbps Ethernet",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2016,
+      "printTech": "ليزر أحادي (Monochrome Laser)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMP",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-ojp-8710",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "OfficeJet Pro 8710 All-in-One Network",
+    "partNumber": "D9L18A",
+    "specsSummary": "طابعة أعمال نافثة للحبر ملونة متعددة المهام (2016) بسرعة 22 صفحة/د، منفذ 10/100 Ethernet + Wi-Fi",
+    "warrantyYears": 2,
+    "printerSpecs": {
+      "releaseYear": 2016,
+      "printTech": "حبر أعمال ملون متعددة المهام (OfficeJet MFP)",
+      "isColor": true,
+      "hasDuplexScanner": false,
+      "protocols": "IPP 631, RAW 9100, AirPrint, Mopria",
+      "nicSpeed": "10/100Mbps Ethernet + Wi-Fi"
+    }
+  },
+  {
+    "id": "prt-hp-ojp-8720",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "OfficeJet Pro 8720 All-in-One Network",
+    "partNumber": "D9L19A",
+    "specsSummary": "طابعة أعمال ملونة بتصميم إخراج أمامي (2016) بسرعة 24 صفحة/د ومسح ثنائي بمسار واحد، Ethernet + Wi-Fi",
+    "warrantyYears": 2,
+    "printerSpecs": {
+      "releaseYear": 2016,
+      "printTech": "حبر أعمال ملون متعددة المهام (OfficeJet MFP)",
+      "isColor": true,
+      "hasDuplexScanner": true,
+      "protocols": "IPP 631, RAW 9100, SMB Scan, AirPrint",
+      "nicSpeed": "10/100Mbps Ethernet + Wi-Fi"
+    }
+  },
+  {
+    "id": "prt-hp-pw-477dw",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "PageWide Pro 477dw Color Network MFP",
+    "partNumber": "D3Q20A",
+    "specsSummary": "طابعة PageWide ملونة فائقة السرعة للمكاتب (2016) بسرعة 55 صفحة/د ومسح ثنائي، Ethernet + Wi-Fi",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2016,
+      "printTech": "حبر PageWide ملون متعددة المهام (PageWide MFP)",
+      "isColor": true,
+      "hasDuplexScanner": true,
+      "protocols": "RAW 9100, IPP 631, SMB Scan, AirPrint",
+      "nicSpeed": "10/100Mbps Ethernet + Wi-Fi"
+    }
+  },
+  {
+    "id": "prt-hp-pw-556dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "PageWide Enterprise Color 556dn",
+    "partNumber": "G1W46A",
+    "specsSummary": "طابعة PageWide ملونة مؤسسية عالية السرعة (2016) بسرعة 75 صفحة/د وأمان Sure Start، 1Gbps Ethernet",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2016,
+      "printTech": "حبر PageWide ملون مؤسسي (Enterprise PageWide)",
+      "isColor": true,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMPv3",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-pw-586dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "PageWide Enterprise Color MFP 586dn",
+    "partNumber": "G1W39A",
+    "specsSummary": "طابعة PageWide ملونة متعددة المهام مؤسسية (2016) بسرعة 75 صفحة/د ومسح مزدوج، 1Gbps Ethernet",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2016,
+      "printTech": "حبر PageWide ملون مؤسسي (Enterprise PageWide MFP)",
+      "isColor": true,
+      "hasDuplexScanner": true,
+      "protocols": "RAW 9100, IPP 631, SMB Scan, SNMPv3",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-clj-m254nw",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "Color LaserJet Pro M254nw",
+    "partNumber": "T6B59A",
+    "specsSummary": "طابعة ليزر ملونة مدمجة شبكية (2017) بسرعة 22 صفحة/د، منفذ 10/100 Ethernet + Wi-Fi + AirPrint",
+    "warrantyYears": 2,
+    "printerSpecs": {
+      "releaseYear": 2017,
+      "printTech": "ليزر ملون مدمج (Compact Color Laser)",
+      "isColor": true,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, AirPrint, Mopria",
+      "nicSpeed": "10/100Mbps Ethernet + Wi-Fi"
+    }
+  },
+  {
+    "id": "prt-hp-clj-m281fdw",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "Color LaserJet Pro MFP M281fdw",
+    "partNumber": "T6B82A",
+    "specsSummary": "طابعة ليزر ملونة متعددة المهام مدمجة (2017) بسرعة 22 صفحة/د، طباعة مزدوجة، Ethernet + Wi-Fi",
+    "warrantyYears": 2,
+    "printerSpecs": {
+      "releaseYear": 2017,
+      "printTech": "ليزر ملون مدمج متعددة المهام (Compact Color MFP)",
+      "isColor": true,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, AirPrint, Mopria",
+      "nicSpeed": "10/100Mbps Ethernet + Wi-Fi"
+    }
+  },
+  {
+    "id": "prt-hp-lj-m607dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet Enterprise M607dn",
+    "partNumber": "K0Q15A",
+    "specsSummary": "طابعة ليزر أحادية مؤسسية (2017) بسرعة 55 صفحة/د، أمان HP Sure Start، طباعة مزدوجة، 1Gbps Ethernet",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2017,
+      "printTech": "ليزر أحادي مؤسسي (Enterprise Mono)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMPv3",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-lj-m608dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet Enterprise M608dn",
+    "partNumber": "K0Q18A",
+    "specsSummary": "طابعة ليزر أحادية مؤسسية فائقة السرعة (2017) بسرعة 65 صفحة/د، HP Sure Start، 1Gbps Ethernet",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2017,
+      "printTech": "ليزر أحادي فائق السرعة (Enterprise Mono)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMPv3",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-lj-m609dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet Enterprise M609dn",
+    "partNumber": "K0Q21A",
+    "specsSummary": "طابعة ليزر أحادية مؤسسية فائقة الإنتاجية (2017) بسرعة 75 صفحة/د، أمان Sure Start، 1Gbps Ethernet",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2017,
+      "printTech": "ليزر أحادي فائق السرعة (Enterprise Mono)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMPv3",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-lj-m631dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet Enterprise MFP M631dn",
+    "partNumber": "J8J63A",
+    "specsSummary": "طابعة ليزر أحادية متعددة المهام مؤسسية (2017) بسرعة 55 صفحة/د ومسح ثنائي بمسار واحد، 1Gbps LAN",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2017,
+      "printTech": "ليزر أحادي مؤسسي متعددة المهام (Enterprise MFP)",
+      "isColor": false,
+      "hasDuplexScanner": true,
+      "protocols": "RAW 9100, IPP 631, SMB Scan, SNMPv3",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-clj-m652dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "Color LaserJet Enterprise M652dn",
+    "partNumber": "J7Z99A",
+    "specsSummary": "طابعة ليزر ملونة مؤسسية سريعة (2017) بسرعة 50 صفحة/د، HP Sure Start، طباعة مزدوجة، 1Gbps LAN",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2017,
+      "printTech": "ليزر ملون مؤسسي (Enterprise Color)",
+      "isColor": true,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMPv3",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-clj-m681dh",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "Color LaserJet Enterprise MFP M681dh",
+    "partNumber": "J8A10A",
+    "specsSummary": "طابعة ليزر ملونة متعددة المهام مؤسسية (2017) بسرعة 50 صفحة/د، مسح ثنائي فائق، 1Gbps Ethernet",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2017,
+      "printTech": "ليزر ملون مؤسسي متعددة المهام (Enterprise Color MFP)",
+      "isColor": true,
+      "hasDuplexScanner": true,
+      "protocols": "RAW 9100, IPP 631, SMB Scan, SNMPv3",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-dj-t1700",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "DesignJet T1700 44-inch CAD/GIS Plotter",
+    "partNumber": "W6B55A",
+    "specsSummary": "راسمة مخططات CAD و GIS مقاس 44 بوصة (2018) مع PostScript مدمج وأمان شبكي، 1Gbps Ethernet",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2018,
+      "printTech": "راسمة مخططات CAD/GIS (Wide-Format Plotter)",
+      "isColor": true,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, HP-GL/2, PostScript, IPP 631",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-dj-z6",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "DesignJet Z6 44-inch PostScript GIS Plotter",
+    "partNumber": "T8W16A",
+    "specsSummary": "راسمة خرائط GIS ورسوميات عالية الدقة 44 بوصة (2018) مع مقص عمودي، 1Gbps Ethernet",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2018,
+      "printTech": "راسمة خرائط ورسوميات (Graphics/GIS Plotter)",
+      "isColor": true,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, PostScript, IPP 631, SNMPv3",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-dj-z9-plus",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "DesignJet Z9+ 44-inch Pro Graphics Plotter",
+    "partNumber": "W3Z72A",
+    "specsSummary": "راسمة احترافية 44 بوصة بـ 9 ألوان حبر للخرائط والمطبوعات الهندسية (2018)، 1Gbps Ethernet",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2018,
+      "printTech": "راسمة احترافية 9 ألوان (Pro Graphics Plotter)",
+      "isColor": true,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, PostScript, IPP 631, SNMPv3",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-laserjet-m404dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet Pro M404dn Network Printer",
+    "partNumber": "W1A53A",
+    "specsSummary": "طابعة ليزر أحادية شبكية (2019) بسرعة 40 صفحة/د، طباعة مزدوجة، RAW 9100 / IPP / LPD، 1Gbps Ethernet",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2019,
+      "printTech": "ليزر أحادي (Monochrome Laser)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMP",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-lj-m428fdn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet Pro MFP M428fdn",
+    "partNumber": "W1A29A",
+    "specsSummary": "طابعة ليزر أحادية متعددة المهام (2019) بسرعة 40 صفحة/د، مسح ثنائي بمسار واحد وفاكس، 1Gbps Ethernet",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2019,
+      "printTech": "ليزر أحادي متعددة المهام (Mono MFP)",
+      "isColor": false,
+      "hasDuplexScanner": true,
+      "protocols": "RAW 9100, IPP 631, SMB Scan, AirPrint",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-clj-m255dw",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "Color LaserJet Pro M255dw",
+    "partNumber": "7KW64A",
+    "specsSummary": "طابعة ليزر ملونة مدمجة شبكية (2019) بسرعة 22 صفحة/د مع طباعة مزدوجة، 10/100 Ethernet + Wi-Fi",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2019,
+      "printTech": "ليزر ملون مدمج (Compact Color Laser)",
+      "isColor": true,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, AirPrint, Mopria",
+      "nicSpeed": "10/100Mbps Ethernet + Wi-Fi"
+    }
+  },
+  {
+    "id": "prt-hp-clj-m283fdw",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "Color LaserJet Pro MFP M283fdw",
+    "partNumber": "7KW75A",
+    "specsSummary": "طابعة ليزر ملونة متعددة المهام مدمجة (2019) بسرعة 22 صفحة/د، طباعة مزدوجة، Ethernet + Wi-Fi",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2019,
+      "printTech": "ليزر ملون مدمج متعددة المهام (Compact Color MFP)",
+      "isColor": true,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, AirPrint, Mopria",
+      "nicSpeed": "10/100Mbps Ethernet + Wi-Fi"
+    }
+  },
+  {
+    "id": "prt-hp-clj-m454dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "Color LaserJet Pro M454dn",
+    "partNumber": "W1Y44A",
+    "specsSummary": "طابعة ليزر ملونة شبكية للمكاتب (2019) بسرعة 28 صفحة/د، طباعة مزدوجة وأمان مدمج، 1Gbps Ethernet",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2019,
+      "printTech": "ليزر ملون (Color Laser)",
+      "isColor": true,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, AirPrint",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-color-m479fdw",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "Color LaserJet Pro MFP M479fdw",
+    "partNumber": "W1A80A",
+    "specsSummary": "طابعة شبكية ملونة متعددة المهام (2019) طباعة/مسح/نسخ/فاكس، منفذ 1G Ethernet + Wi-Fi + AirPrint",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2019,
+      "printTech": "ليزر ملون متعددة المهام (Color MFP)",
+      "isColor": true,
+      "hasDuplexScanner": true,
+      "protocols": "RAW 9100, IPP 631, SMB Scan, AirPrint",
+      "nicSpeed": "1Gbps Ethernet + Wi-Fi"
+    }
+  },
+  {
+    "id": "prt-hp-lj-m507dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet Enterprise M507dn",
+    "partNumber": "1PV87A",
+    "specsSummary": "طابعة ليزر أحادية مؤسسية (2019) بسرعة 45 صفحة/د، FutureSmart وأمان HP Sure Start، 1Gbps Ethernet",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2019,
+      "printTech": "ليزر أحادي مؤسسي (Enterprise Mono)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMPv3",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-lj-m528dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet Enterprise MFP M528dn",
+    "partNumber": "1PV64A",
+    "specsSummary": "طابعة ليزر أحادية متعددة المهام مؤسسية (2019) بسرعة 45 صفحة/د، مسح ثنائي فائق، 1Gbps Ethernet",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2019,
+      "printTech": "ليزر أحادي مؤسسي متعددة المهام (Enterprise MFP)",
+      "isColor": false,
+      "hasDuplexScanner": true,
+      "protocols": "RAW 9100, IPP 631, SMB Scan, SNMPv3",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-lj-m610dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet Enterprise M610dn",
+    "partNumber": "7PS82A",
+    "specsSummary": "طابعة ليزر أحادية مؤسسية (2019) بسرعة 55 صفحة/د، طباعة مزدوجة وأمان Sure Start، 1Gbps Ethernet",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2019,
+      "printTech": "ليزر أحادي مؤسسي (Enterprise Mono)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMPv3",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-enterprise-m611dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet Enterprise M611dn High-Speed",
+    "partNumber": "7PS84A",
+    "specsSummary": "طابعة ليزر أحادية عالية السرعة (2019) بسرعة 65 صفحة/د للأقسام الكبيرة، طباعة مزدوجة، 1Gbps LAN",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2019,
+      "printTech": "ليزر أحادي فائق السرعة (Enterprise Mono)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMPv3",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-lj-m612dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet Enterprise M612dn Ultra-Speed",
+    "partNumber": "7PS86A",
+    "specsSummary": "طابعة ليزر أحادية فائقة الإنتاجية (2019) بسرعة 75 صفحة/د للأقسام الكبرى، 1Gbps Ethernet",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2019,
+      "printTech": "ليزر أحادي فائق السرعة (Enterprise Mono)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMPv3",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-lj-m635h",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet Enterprise MFP M635h",
+    "partNumber": "7PS97A",
+    "specsSummary": "طابعة ليزر أحادية متعددة المهام A4 فائقة السرعة (2019) بسرعة 65 صفحة/د، مسح مزدوج، 1Gbps LAN",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2019,
+      "printTech": "ليزر أحادي مؤسسي متعددة المهام (Enterprise MFP)",
+      "isColor": false,
+      "hasDuplexScanner": true,
+      "protocols": "RAW 9100, IPP 631, SMB Scan, SNMPv3",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-clj-m751dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "Color LaserJet Enterprise M751dn A3",
+    "partNumber": "T3U44A",
+    "specsSummary": "طابعة ليزر ملونة A3 مؤسسية (2019) بسرعة 41 صفحة/د، أمان Sure Start، منفذ 1Gbps Ethernet",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2019,
+      "printTech": "ليزر ملون مؤسسي A3 (Enterprise Color A3)",
+      "isColor": true,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMPv3",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-clj-m776dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "Color LaserJet Enterprise MFP M776dn A3",
+    "partNumber": "T3U55A",
+    "specsSummary": "آلة تصوير وطباعة ليزر ملونة A3 مؤسسية (2019) بسرعة 46 صفحة/د، مسح ثنائي فائق، 1Gbps Ethernet",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2019,
+      "printTech": "ليزر ملون A3 متعددة المهام (Enterprise Color MFP A3)",
+      "isColor": true,
+      "hasDuplexScanner": true,
+      "protocols": "RAW 9100, IPP 631, SMB Scan, SNMPv3",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-clj-m856dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "Color LaserJet Enterprise M856dn A3",
+    "partNumber": "T3U51A",
+    "specsSummary": "طابعة ليزر ملونة A3 عالية السرعة للمؤسسات (2019) بسرعة 56 صفحة/د، 1Gbps Ethernet",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2019,
+      "printTech": "ليزر ملون A3 فائق التحمل (Enterprise Color A3)",
+      "isColor": true,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMPv3",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-lj-e50145dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet Managed E50145dn",
+    "partNumber": "3JN69A",
+    "specsSummary": "طابعة ليزر أحادية مؤسسية مُدارة MPS (2019) بسرعة 45 صفحة/د، FutureSmart، 1Gbps Ethernet",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2019,
+      "printTech": "ليزر أحادي مُدار (Managed Enterprise Mono)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMPv3",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-lj-e52645dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet Managed MFP E52645dn",
+    "partNumber": "1PS54A",
+    "specsSummary": "طابعة ليزر أحادية متعددة المهام مُدارة MPS (2019) بسرعة 45 صفحة/د ومسح ثنائي، 1Gbps Ethernet",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2019,
+      "printTech": "ليزر أحادي مُدار متعددة المهام (Managed Mono MFP)",
+      "isColor": false,
+      "hasDuplexScanner": true,
+      "protocols": "RAW 9100, IPP 631, SMB Scan, SNMPv3",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-lj-e60155dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet Managed E60155dn",
+    "partNumber": "3GY09A",
+    "specsSummary": "طابعة ليزر أحادية مؤسسية مُدارة MPS (2019) بسرعة 55 صفحة/د، سعة أحبار عالية، 1Gbps Ethernet",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2019,
+      "printTech": "ليزر أحادي مُدار (Managed Enterprise Mono)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMPv3",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-lj-e62655dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet Managed MFP E62655dn",
+    "partNumber": "3GY14A",
+    "specsSummary": "طابعة ليزر أحادية متعددة المهام مُدارة MPS (2019) بسرعة 55 صفحة/د ومسح ثنائي، 1Gbps Ethernet",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2019,
+      "printTech": "ليزر أحادي مُدار متعددة المهام (Managed Mono MFP)",
+      "isColor": false,
+      "hasDuplexScanner": true,
+      "protocols": "RAW 9100, IPP 631, SMB Scan, SNMPv3",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-ojp-9010",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "OfficeJet Pro 9010 All-in-One Network",
+    "partNumber": "1KR53A",
+    "specsSummary": "طابعة أعمال نافثة للحبر ملونة ذكية (2019) بسرعة 22 صفحة/د ومسح مزدوج، Ethernet + Wi-Fi",
+    "warrantyYears": 2,
+    "printerSpecs": {
+      "releaseYear": 2019,
+      "printTech": "حبر أعمال ملون متعددة المهام (OfficeJet MFP)",
+      "isColor": true,
+      "hasDuplexScanner": true,
+      "protocols": "IPP 631, RAW 9100, SMB Scan, AirPrint",
+      "nicSpeed": "10/100Mbps Ethernet + Wi-Fi"
+    }
+  },
+  {
+    "id": "prt-hp-ojp-9020",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "OfficeJet Pro 9020 Heavy-Duty Network",
+    "partNumber": "1MR78A",
+    "specsSummary": "طابعة أعمال ملونة بدرجي ورق (2019) بسرعة 24 صفحة/د ومسح ثنائي بمسار واحد، Ethernet + Wi-Fi",
+    "warrantyYears": 2,
+    "printerSpecs": {
+      "releaseYear": 2019,
+      "printTech": "حبر أعمال ملون متعددة المهام (OfficeJet MFP)",
+      "isColor": true,
+      "hasDuplexScanner": true,
+      "protocols": "IPP 631, RAW 9100, SMB Scan, AirPrint",
+      "nicSpeed": "10/100Mbps Ethernet + Wi-Fi"
+    }
+  },
+  {
+    "id": "prt-hp-dj-t1600",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "DesignJet T1600 36-inch Enterprise Plotter",
+    "partNumber": "3EK10A",
+    "specsSummary": "راسمة مخططات هندسية CAD مؤسسية 36 بوصة (2019) مع PostScript ومجمع مطبوعات، 1Gbps Ethernet",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2019,
+      "printTech": "راسمة مخططات هندسية مؤسسية (Enterprise Plotter)",
+      "isColor": true,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, HP-GL/2, PostScript, IPP 631",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-dj-t2600",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "DesignJet T2600 36-inch PostScript MFP Plotter",
+    "partNumber": "3XB78A",
+    "specsSummary": "راسمة وماسحة مخططات هندسية مؤسسية 36 بوصة (2019) لمجموعات العمل، PostScript، 1Gbps Ethernet",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2019,
+      "printTech": "راسمة وماسحة هندسية مؤسسية (Enterprise MFP Plotter)",
+      "isColor": true,
+      "hasDuplexScanner": true,
+      "protocols": "RAW 9100, HP-GL/2, PostScript, SMB Scan",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-clj-m554dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "Color LaserJet Enterprise M554dn",
+    "partNumber": "7ZU81A",
+    "specsSummary": "طابعة ليزر ملونة مؤسسية (2020) بسرعة 35 صفحة/د، FutureSmart وأمان HP Wolf، 1Gbps Ethernet",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2020,
+      "printTech": "ليزر ملون مؤسسي (Enterprise Color)",
+      "isColor": true,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMPv3",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-clj-m555dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "Color LaserJet Enterprise M555dn",
+    "partNumber": "7ZU78A",
+    "specsSummary": "طابعة ليزر ملونة مؤسسية عالية الأداء (2020) بسرعة 40 صفحة/د، طباعة مزدوجة، 1Gbps Ethernet",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2020,
+      "printTech": "ليزر ملون مؤسسي (Enterprise Color)",
+      "isColor": true,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMPv3",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-clj-m578dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "Color LaserJet Enterprise MFP M578dn",
+    "partNumber": "7ZU85A",
+    "specsSummary": "طابعة ليزر ملونة متعددة المهام مؤسسية (2020) بسرعة 40 صفحة/د ومسح ثنائي فائق، 1Gbps Ethernet",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2020,
+      "printTech": "ليزر ملون مؤسسي متعددة المهام (Enterprise Color MFP)",
+      "isColor": true,
+      "hasDuplexScanner": true,
+      "protocols": "RAW 9100, IPP 631, SMB Scan, SNMPv3",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-dj-t230",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "DesignJet T230 24-inch Compact Plotter",
+    "partNumber": "5HB07A",
+    "specsSummary": "راسمة مخططات هندسية A1 مدمجة مقاس 24 بوصة (2020) للمكاتب الهندسية، 10/100 Ethernet + Wi-Fi",
+    "warrantyYears": 2,
+    "printerSpecs": {
+      "releaseYear": 2020,
+      "printTech": "راسمة مخططات A1 مدمجة (Compact Plotter)",
+      "isColor": true,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, AirPrint",
+      "nicSpeed": "10/100Mbps Ethernet + Wi-Fi"
+    }
+  },
+  {
+    "id": "prt-hp-dj-t250",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "DesignJet T250 24-inch Compact Plotter",
+    "partNumber": "5HB06A",
+    "specsSummary": "راسمة مخططات هندسية A1 سريعة 24 بوصة (2020) بدقة عالية، 10/100 Ethernet + Wi-Fi",
+    "warrantyYears": 2,
+    "printerSpecs": {
+      "releaseYear": 2020,
+      "printTech": "راسمة مخططات A1 مدمجة (Compact Plotter)",
+      "isColor": true,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, AirPrint",
+      "nicSpeed": "10/100Mbps Ethernet + Wi-Fi"
+    }
+  },
+  {
+    "id": "prt-hp-designjet-t650",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "DesignJet T650 36-inch Engineering Plotter",
+    "partNumber": "5HB10A",
+    "specsSummary": "راسمة مخططات هندسية كبيرة A0/A1 ملونة شبكية للمكاتب الهندسية (2020) مع حامل وملقم، 1GbE + Wi-Fi",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2020,
+      "printTech": "راسمة مخططات هندسية (Wide-Format Plotter)",
+      "isColor": true,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, HP-GL/2, AirPrint",
+      "nicSpeed": "1Gbps Ethernet + Wi-Fi"
+    }
+  },
+  {
+    "id": "prt-hp-lj-m234sdn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet Pro MFP M234sdn",
+    "partNumber": "6GX00F",
+    "specsSummary": "طابعة ليزر أحادية متعددة المهام مدمجة (2021) بسرعة 30 صفحة/د وطباعة مزدوجة سريعة، 10/100 Ethernet",
+    "warrantyYears": 2,
+    "printerSpecs": {
+      "releaseYear": 2021,
+      "printTech": "ليزر أحادي مدمج متعددة المهام (Compact Mono MFP)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, AirPrint, Mopria",
+      "nicSpeed": "10/100Mbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-lj-m406dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet Enterprise M406dn",
+    "partNumber": "3PZ15A",
+    "specsSummary": "طابعة ليزر أحادية مؤسسية مدمجة (2021) بسرعة 40 صفحة/د بنظام FutureSmart 5، منفذ 1Gbps Ethernet",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2021,
+      "printTech": "ليزر أحادي مؤسسي (Enterprise Mono)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMPv3, 802.1X",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-lj-m430f",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet Enterprise MFP M430f",
+    "partNumber": "3PZ55A",
+    "specsSummary": "طابعة ليزر أحادية متعددة المهام مؤسسية (2021) بسرعة 40 صفحة/د بنظام FutureSmart 5 ومسح ثنائي، 1GbE",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2021,
+      "printTech": "ليزر أحادي مؤسسي متعددة المهام (Enterprise MFP)",
+      "isColor": false,
+      "hasDuplexScanner": true,
+      "protocols": "RAW 9100, IPP 631, SMB Scan, SNMPv3, 802.1X",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-clj-m455dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "Color LaserJet Enterprise M455dn",
+    "partNumber": "3PZ95A",
+    "specsSummary": "طابعة ليزر ملونة مؤسسية مدمجة (2021) بسرعة 29 صفحة/د بنظام FutureSmart 5 وأمان HP Wolf، 1GbE",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2021,
+      "printTech": "ليزر ملون مؤسسي (Enterprise Color)",
+      "isColor": true,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMPv3, 802.1X",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-clj-m480f",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "Color LaserJet Enterprise MFP M480f",
+    "partNumber": "3QA55A",
+    "specsSummary": "طابعة ليزر ملونة متعددة المهام مؤسسية (2021) بسرعة 29 صفحة/د، FutureSmart 5 ومسح ثنائي، 1GbE",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2021,
+      "printTech": "ليزر ملون مؤسسي متعددة المهام (Enterprise Color MFP)",
+      "isColor": true,
+      "hasDuplexScanner": true,
+      "protocols": "RAW 9100, IPP 631, SMB Scan, SNMPv3, 802.1X",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-st-7305",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "Smart Tank 7305 All-in-One Network",
+    "partNumber": "28B75A",
+    "specsSummary": "طابعة خزان حبر ملونة اقتصادية شبكية (2021) مع طباعة مزدوجة وملقم مستندات، Ethernet + Wi-Fi",
+    "warrantyYears": 2,
+    "printerSpecs": {
+      "releaseYear": 2021,
+      "printTech": "خزان حبر ملون (Smart Tank Inkjet MFP)",
+      "isColor": true,
+      "hasDuplexScanner": false,
+      "protocols": "IPP 631, AirPrint, Mopria",
+      "nicSpeed": "10/100Mbps Ethernet + Wi-Fi"
+    }
+  },
+  {
+    "id": "prt-hp-st-7605",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "Smart Tank 7605 Business Network MFP",
+    "partNumber": "28C02A",
+    "specsSummary": "طابعة خزان حبر ملونة للأعمال (2022) بشاشة لمس وفاكس وطباعة مزدوجة، 10/100 Ethernet + Wi-Fi",
+    "warrantyYears": 2,
+    "printerSpecs": {
+      "releaseYear": 2022,
+      "printTech": "خزان حبر ملون (Smart Tank Inkjet MFP)",
+      "isColor": true,
+      "hasDuplexScanner": false,
+      "protocols": "IPP 631, AirPrint, Mopria",
+      "nicSpeed": "10/100Mbps Ethernet + Wi-Fi"
+    }
+  },
+  {
+    "id": "prt-hp-lj-3003dw",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet Pro 3003dw / 3001dw",
+    "partNumber": "3G654A",
+    "specsSummary": "طابعة ليزر أحادية حديثة لفرق العمل (2022) بسرعة 35 صفحة/د، HP Wolf Pro Security، Ethernet + Wi-Fi",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2022,
+      "printTech": "ليزر أحادي حديث (LaserJet Pro Mono)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, AirPrint, Mopria",
+      "nicSpeed": "10/100Mbps Ethernet + Wi-Fi"
+    }
+  },
+  {
+    "id": "prt-hp-lj-3103fdw",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet Pro MFP 3103fdw / 3101fdw",
+    "partNumber": "3G632A",
+    "specsSummary": "طابعة ليزر أحادية متعددة المهام حديثة (2022) بسرعة 35 صفحة/د، HP Wolf Pro Security، Ethernet + Wi-Fi",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2022,
+      "printTech": "ليزر أحادي متعددة المهام (LaserJet Pro MFP)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, SMB Scan, AirPrint",
+      "nicSpeed": "10/100Mbps Ethernet + Wi-Fi"
+    }
+  },
+  {
+    "id": "prt-hp-lj-4003dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet Pro 4003dn / 4001dn",
+    "partNumber": "2Z609A",
+    "specsSummary": "طابعة ليزر أحادية شبكية حديثة (2022) بسرعة 42 صفحة/د، طباعة مزدوجة وأمان HP Wolf Pro، 1Gbps LAN",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2022,
+      "printTech": "ليزر أحادي حديث (LaserJet Pro Mono)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMPv3, 802.1X",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-lj-4103fdn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet Pro MFP 4103fdn / 4101fdn",
+    "partNumber": "2Z628A",
+    "specsSummary": "طابعة ليزر أحادية متعددة المهام حديثة (2022) بسرعة 42 صفحة/د، مسح ثنائي بمسار واحد، 1Gbps Ethernet",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2022,
+      "printTech": "ليزر أحادي متعددة المهام (LaserJet Pro MFP)",
+      "isColor": false,
+      "hasDuplexScanner": true,
+      "protocols": "RAW 9100, IPP 631, SMB Scan, SNMPv3, 802.1X",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-lj-e73025dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet Managed MFP E73025dn / E73030dn A3",
+    "partNumber": "5QJ84A",
+    "specsSummary": "آلة تصوير وطباعة ليزر أحادية A3 مُدارة من الجيل الجديد (2022) بسرعة 25-30 صفحة/د، 1Gbps Ethernet",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2022,
+      "printTech": "ليزر أحادي A3 مُدار (Managed A3 Mono MFP)",
+      "isColor": false,
+      "hasDuplexScanner": true,
+      "protocols": "RAW 9100, IPP 631, SMB Scan, SNMPv3, 802.1X",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-clj-e78625dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "Color LaserJet Managed MFP E78625dn / E78635dn A3",
+    "partNumber": "5QJ90A",
+    "specsSummary": "آلة تصوير وطباعة ليزر ملونة A3 مُدارة من الجيل الجديد (2022) بسرعة 25-35 صفحة/د، 1Gbps Ethernet",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2022,
+      "printTech": "ليزر ملون A3 مُدار (Managed A3 Color MFP)",
+      "isColor": true,
+      "hasDuplexScanner": true,
+      "protocols": "RAW 9100, IPP 631, SMB Scan, SNMPv3, 802.1X",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-lj-e82650dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet Managed MFP E82650dn / E82670dn A3",
+    "partNumber": "5QK13A",
+    "specsSummary": "آلة تصوير وطباعة ليزر أحادية A3 فائقة السرعة مُدارة (2022) بسرعة 50-70 صفحة/د، 1Gbps Ethernet",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2022,
+      "printTech": "ليزر أحادي A3 مُدار عالي السرعة (Managed A3 Mono MFP)",
+      "isColor": false,
+      "hasDuplexScanner": true,
+      "protocols": "RAW 9100, IPP 631, SMB Scan, SNMPv3, 802.1X",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-clj-e87750dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "Color LaserJet Managed MFP E87750dn / E87770z A3",
+    "partNumber": "5QK03A",
+    "specsSummary": "آلة تصوير وطباعة ليزر ملونة A3 رائدة ومُدارة (2022) بسرعة 50-70 صفحة/د وأمان HP Wolf، 1Gbps LAN",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2022,
+      "printTech": "ليزر ملون A3 مُدار رائد (Managed A3 Color Flow MFP)",
+      "isColor": true,
+      "hasDuplexScanner": true,
+      "protocols": "RAW 9100, IPP 631, SMB Scan, SNMPv3, 802.1X",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-ljt-2504dw",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet Tank 2504dw Network",
+    "partNumber": "1G3E8A",
+    "specsSummary": "طابعة ليزر أحادية بخزان حبر جاف قابل لإعادة التعبئة (2023) بسرعة 22 صفحة/د، Ethernet + Wi-Fi",
+    "warrantyYears": 2,
+    "printerSpecs": {
+      "releaseYear": 2023,
+      "printTech": "ليزر أحادي خزان حبر (LaserJet Tank)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, AirPrint, Mopria",
+      "nicSpeed": "10/100Mbps Ethernet + Wi-Fi"
+    }
+  },
+  {
+    "id": "prt-hp-ljt-2604sdw",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "LaserJet Tank MFP 2604sdw Network",
+    "partNumber": "381V1A",
+    "specsSummary": "طابعة ليزر أحادية متعددة المهام بخزان حبر جاف (2023) بسرعة 22 صفحة/د وطباعة مزدوجة، Ethernet + Wi-Fi",
+    "warrantyYears": 2,
+    "printerSpecs": {
+      "releaseYear": 2023,
+      "printTech": "ليزر أحادي خزان حبر متعددة المهام (LaserJet Tank MFP)",
+      "isColor": false,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, AirPrint, Mopria",
+      "nicSpeed": "10/100Mbps Ethernet + Wi-Fi"
+    }
+  },
+  {
+    "id": "prt-hp-clj-5700dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "Color LaserJet Enterprise 5700dn (TerraJet)",
+    "partNumber": "6QN28A",
+    "specsSummary": "طابعة ليزر ملونة مؤسسية حديثة بتقنية TerraJet (2023) بسرعة 45 صفحة/د، HP Wolf Enterprise، 1GbE",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2023,
+      "printTech": "ليزر ملون مؤسسي TerraJet (Enterprise Color)",
+      "isColor": true,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMPv3, 802.1X",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-clj-5800dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "Color LaserJet Enterprise MFP 5800dn (TerraJet)",
+    "partNumber": "6QN29A",
+    "specsSummary": "طابعة ليزر ملونة متعددة المهام مؤسسية بتقنية TerraJet (2023) بسرعة 45 صفحة/د ومسح ثنائي، 1GbE",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2023,
+      "printTech": "ليزر ملون مؤسسي TerraJet (Enterprise Color MFP)",
+      "isColor": true,
+      "hasDuplexScanner": true,
+      "protocols": "RAW 9100, IPP 631, SMB Scan, SNMPv3, 802.1X",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-clj-6700dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "Color LaserJet Enterprise 6700dn (TerraJet)",
+    "partNumber": "6QN33A",
+    "specsSummary": "طابعة ليزر ملونة مؤسسية فائقة السرعة بتقنية TerraJet (2023) بسرعة 55 صفحة/د، 1Gbps Ethernet",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2023,
+      "printTech": "ليزر ملون مؤسسي فائق السرعة (Enterprise Color)",
+      "isColor": true,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMPv3, 802.1X",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-clj-6800dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "Color LaserJet Enterprise MFP 6800dn (TerraJet)",
+    "partNumber": "6QN35A",
+    "specsSummary": "طابعة ليزر ملونة متعددة المهام فائقة السرعة بتقنية TerraJet (2023) بسرعة 55 صفحة/د، 1Gbps LAN",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2023,
+      "printTech": "ليزر ملون مؤسسي فائق السرعة (Enterprise Color MFP)",
+      "isColor": true,
+      "hasDuplexScanner": true,
+      "protocols": "RAW 9100, IPP 631, SMB Scan, SNMPv3, 802.1X",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-clj-x55745dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "Color LaserJet Enterprise X55745dn / X58045dn",
+    "partNumber": "6QP97A",
+    "specsSummary": "طابعة ليزر ملونة مؤسسية مُدارة بتقنية TerraJet (2023) بسرعة 45 صفحة/د وأمان HP Wolf، 1Gbps LAN",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2023,
+      "printTech": "ليزر ملون مؤسسي مُدار TerraJet (Managed Color)",
+      "isColor": true,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMPv3, 802.1X",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-clj-x65455dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "Color LaserJet Enterprise X65455dn / X67755dn",
+    "partNumber": "6QQ01A",
+    "specsSummary": "طابعة ليزر ملونة مؤسسية مُدارة فائقة الأداء TerraJet (2023) بسرعة 55 صفحة/د، 1Gbps Ethernet",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2023,
+      "printTech": "ليزر ملون مؤسسي مُدار TerraJet (Managed Color)",
+      "isColor": true,
+      "hasDuplexScanner": true,
+      "protocols": "RAW 9100, IPP 631, SMB Scan, SNMPv3, 802.1X",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-ojp-9110b",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "OfficeJet Pro 9110b Business Network",
+    "partNumber": "4U557B",
+    "specsSummary": "طابعة أعمال ملونة شبكية حديثة (2023) بدعم PCL6/PS3 وأمان HP Wolf Pro، Ethernet + Wi-Fi",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2023,
+      "printTech": "حبر أعمال ملون (OfficeJet Pro Commercial)",
+      "isColor": true,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, PCL6, PS3, AirPrint",
+      "nicSpeed": "10/100Mbps Ethernet + Wi-Fi"
+    }
+  },
+  {
+    "id": "prt-hp-ojp-9120b",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "OfficeJet Pro 9120b / 9125e Network MFP",
+    "partNumber": "4U560B",
+    "specsSummary": "طابعة أعمال ملونة متعددة المهام من الجيل الجديد (2023) بسرعة 22 صفحة/د، HP Wolf Pro، Ethernet + Wi-Fi",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2023,
+      "printTech": "حبر أعمال ملون متعددة المهام (OfficeJet Pro MFP)",
+      "isColor": true,
+      "hasDuplexScanner": true,
+      "protocols": "RAW 9100, IPP 631, SMB Scan, AirPrint",
+      "nicSpeed": "10/100Mbps Ethernet + Wi-Fi"
+    }
+  },
+  {
+    "id": "prt-hp-ojp-9130b",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "OfficeJet Pro 9130b / 9135e Heavy-Duty MFP",
+    "partNumber": "4U563B",
+    "specsSummary": "طابعة أعمال ملونة عالية الإنتاجية بدرجي ورق (2023) بسرعة 25 صفحة/د ومسح ثنائي، Ethernet + Wi-Fi",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2023,
+      "printTech": "حبر أعمال ملون متعددة المهام (OfficeJet Pro MFP)",
+      "isColor": true,
+      "hasDuplexScanner": true,
+      "protocols": "RAW 9100, IPP 631, SMB Scan, AirPrint",
+      "nicSpeed": "10/100Mbps Ethernet + Wi-Fi"
+    }
+  },
+  {
+    "id": "prt-hp-ojp-9730e",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "OfficeJet Pro 9730e Wide-Format A3 Network MFP",
+    "partNumber": "537P5B",
+    "specsSummary": "طابعة أعمال نافثة للحبر ملونة مقاس A3 حديثة (2023) بدرجي ورق ومسح ضوئي، Ethernet + Wi-Fi",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2023,
+      "printTech": "حبر أعمال ملون A3 متعددة المهام (Wide-Format OfficeJet MFP)",
+      "isColor": true,
+      "hasDuplexScanner": true,
+      "protocols": "RAW 9100, IPP 631, AirPrint, Mopria",
+      "nicSpeed": "10/100Mbps Ethernet + Wi-Fi"
+    }
+  },
+  {
+    "id": "prt-hp-dj-t850",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "DesignJet T850 36-inch Multi-Format Plotter",
+    "partNumber": "2Y9H0A",
+    "specsSummary": "راسمة مخططات هندسية متعددة المقاسات A0/A1/A3 (2023) بدرج مدمج بدون تبديل ورق، 1Gbps Ethernet + Wi-Fi",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2023,
+      "printTech": "راسمة مخططات متعددة المقاسات (Multi-Format Plotter)",
+      "isColor": true,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, HP-GL/2, IPP 631, AirPrint",
+      "nicSpeed": "1Gbps Ethernet + Wi-Fi"
+    }
+  },
+  {
+    "id": "prt-hp-dj-t950",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "DesignJet T950 36-inch High-Volume Plotter",
+    "partNumber": "2Y9H1A",
+    "specsSummary": "راسمة مخططات هندسية عالية الإنتاجية 36 بوصة مع مجمع فرز آلي (2023)، HP Wolf Pro، 1Gbps Ethernet",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2023,
+      "printTech": "راسمة مخططات عالية الإنتاجية (Production CAD Plotter)",
+      "isColor": true,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, HP-GL/2, IPP 631, SNMPv3",
+      "nicSpeed": "1Gbps Ethernet + Wi-Fi"
+    }
+  },
+  {
+    "id": "prt-hp-clj-3203dw",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "Color LaserJet Pro 3203dw / 3201dw (TerraJet)",
+    "partNumber": "499N4A",
+    "specsSummary": "أحدث طابعة ليزر ملونة مدمجة بتقنية TerraJet (2024) بسرعة 26 صفحة/د، منفذ 1Gbps Ethernet + Wi-Fi + 802.1X",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2024,
+      "printTech": "ليزر ملون TerraJet حديث (Color LaserJet Pro)",
+      "isColor": true,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, AirPrint, Mopria, 802.1X",
+      "nicSpeed": "1Gbps Ethernet + Wi-Fi"
+    }
+  },
+  {
+    "id": "prt-hp-clj-3303fdw",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "Color LaserJet Pro MFP 3303fdw / 3301fdw (TerraJet)",
+    "partNumber": "499M8A",
+    "specsSummary": "أحدث طابعة ليزر ملونة متعددة المهام بتقنية TerraJet (2024) بسرعة 26 صفحة/د، 1Gbps Ethernet + Wi-Fi + 802.1X",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2024,
+      "printTech": "ليزر ملون TerraJet متعددة المهام (Color LaserJet Pro MFP)",
+      "isColor": true,
+      "hasDuplexScanner": true,
+      "protocols": "RAW 9100, IPP 631, SMB Scan, AirPrint, 802.1X",
+      "nicSpeed": "1Gbps Ethernet + Wi-Fi"
+    }
+  },
+  {
+    "id": "prt-hp-clj-4203dn",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "Color LaserJet Pro 4203dn / 4201dn (TerraJet)",
+    "partNumber": "4RA87A",
+    "specsSummary": "أحدث طابعة ليزر ملونة لفرق العمل بتقنية TerraJet (2024) بسرعة 35 صفحة/د، HP Wolf Pro، 1Gbps Ethernet",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2024,
+      "printTech": "ليزر ملون TerraJet حديث (Color LaserJet Pro)",
+      "isColor": true,
+      "hasDuplexScanner": false,
+      "protocols": "RAW 9100, IPP 631, LPD 515, SNMPv3, 802.1X",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  },
+  {
+    "id": "prt-hp-clj-4303fdw",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "Color LaserJet Pro MFP 4303fdw / 4301fdw (TerraJet)",
+    "partNumber": "5HH67A",
+    "specsSummary": "أحدث طابعة ليزر ملونة متعددة المهام لفرق العمل TerraJet (2024) بسرعة 35 صفحة/د ومسح ثنائي، 1GbE + Wi-Fi",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2024,
+      "printTech": "ليزر ملون TerraJet متعددة المهام (Color LaserJet Pro MFP)",
+      "isColor": true,
+      "hasDuplexScanner": true,
+      "protocols": "RAW 9100, IPP 631, SMB Scan, SNMPv3, 802.1X",
+      "nicSpeed": "1Gbps Ethernet + Wi-Fi"
+    }
+  },
+  {
+    "id": "prt-hp-dj-xl3800",
+    "type": "printer",
+    "baseElementType": "printer",
+    "manufacturer": "Hewlett Packard (HP)",
+    "modelName": "DesignJet XL 3800 36-inch Production MFP Plotter",
+    "partNumber": "7QR88A",
+    "specsSummary": "أحدث راسمة وماسحة مخططات هندسية إنتاجية 36 بوصة (2024) بسرعة 6 مخططات/د، HP Wolf Enterprise، 1Gbps LAN",
+    "warrantyYears": 3,
+    "printerSpecs": {
+      "releaseYear": 2024,
+      "printTech": "راسمة وماسحة إنتاجية (Production MFP Plotter)",
+      "isColor": true,
+      "hasDuplexScanner": true,
+      "protocols": "RAW 9100, HP-GL/2, PostScript, SMB Scan, SNMPv3",
+      "nicSpeed": "1Gbps Ethernet"
+    }
+  }
+]

@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Production build & TypeScript incremental cache
+dist/
+tsconfig.tsbuildinfo
+
+# Local SQLite database & runtime data
+data/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Logs & OS artifacts
+logs/
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Exported local reports/archives
+*.pdf
+*.netplan.json
+*.tar.gz

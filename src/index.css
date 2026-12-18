@@ -1,0 +1,159 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    color: #000000;
+    background-color: #f1f5f9;
+    font-family: "IBM Plex Sans Arabic", "SF Pro Arabic", "Segoe UI", Tahoma, Arial, sans-serif;
+    line-height: 1.65;
+  }
+
+  p,
+  li,
+  textarea {
+    line-height: 1.65;
+  }
+
+  button {
+    color: #000000;
+  }
+
+  .font-mono-tech {
+    font-family: "JetBrains Mono", "SF Mono", Menlo, Monaco, Consolas, monospace;
+    direction: ltr;
+    unicode-bidi: isolate;
+  }
+}
+
+/* Guarantee crisp solid black text in all form controls and browser autofill */
+input,
+select,
+textarea,
+option {
+  color: #000000 !important;
+  -webkit-text-fill-color: #000000 !important;
+  opacity: 1 !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #404040 !important;
+  -webkit-text-fill-color: #404040 !important;
+  opacity: 0.75 !important;
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+textarea:-webkit-autofill,
+select:-webkit-autofill {
+  -webkit-text-fill-color: #000000 !important;
+  -webkit-box-shadow: 0 0 0 1000px #ffffff inset !important;
+  caret-color: #000000;
+}
+
+/* Custom formal light scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+@media print {
+  @page {
+    size: auto;
+    margin: 10mm;
+  }
+  html,
+  body,
+  #root {
+    height: auto !important;
+    min-height: 0 !important;
+    width: 100% !important;
+    overflow: visible !important;
+    background: #ffffff !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  /* Print Blueprint Mode (Ctrl+P from canvas or "طباعة المخطط" button) */
+  body.printing-blueprint .print-app-shell,
+  body.printing-blueprint #bom-print-area,
+  body.printing-blueprint #entity-report-print-area,
+  body.printing-blueprint #network-range-report-print-area,
+  body.printing-blueprint #spec-print-area,
+  body.printing-blueprint #print-options-modal-backdrop {
+    display: none !important;
+  }
+  body.printing-blueprint #blueprint-print-area {
+    display: block !important;
+    position: static !important;
+    width: 100% !important;
+    height: auto !important;
+    overflow: visible !important;
+    background: #ffffff !important;
+  }
+  body.printing-blueprint .print-page-sheet {
+    break-after: page;
+    page-break-after: always;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  body.printing-blueprint .print-page-sheet:last-child {
+    break-after: auto;
+    page-break-after: auto;
+  }
+
+  /* Modal Report Print Mode (BOM, Comprehensive Entity Report, or Device Spec Sheet Modal) */
+  body:not(.printing-blueprint) .print-app-shell {
+    display: none !important;
+  }
+  body:not(.printing-blueprint) .print-modal-backdrop {
+    position: static !important;
+    inset: auto !important;
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+    padding: 0 !important;
+    background: transparent !important;
+    backdrop-filter: none !important;
+  }
+  body:not(.printing-blueprint) #bom-print-area,
+  body:not(.printing-blueprint) #entity-report-print-area,
+  body:not(.printing-blueprint) #network-range-report-print-area,
+  body:not(.printing-blueprint) #spec-print-area {
+    position: static !important;
+    transform: none !important;
+    width: 100% !important;
+    max-width: none !important;
+    max-height: none !important;
+    height: auto !important;
+    overflow: visible !important;
+    border: none !important;
+    box-shadow: none !important;
+    background: #ffffff !important;
+    color: #000000 !important;
+    padding: 0 !important;
+  }
+}
